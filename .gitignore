@@ -1,0 +1,47 @@
+# Fichiers compilés Java
+*.class
+
+# Dossiers de build
+/bin/
+/target/
+/build/
+/out/
+
+# Maven
+/target/
+
+# Gradle
+/.gradle/
+/build/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archives de distribution
+*.jar
+*.war
+*.ear
+
+# Fichiers temporaires et OS
+*~
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Répertoires de dépendances locales
+/lib/
+
+# Fichiers générés
+/generated/
